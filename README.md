@@ -29,7 +29,7 @@ I am a blockchain security researcher with extensive experience in public contes
 
 | Project | Type | Language | Company | Report |
 |--------|------|----------|---------|--------|
-| Meteora Dlmm | Dex | solana | Zenith | Pending |
+| Meteora Dlmm | Dex | solana | Zenith | [link](https://github.com/zenith-security/reports/blob/main/reports/Zenith%20Audit%20Report%20-%20Meteora.pdf) |
 | alien-id solana bridge program | bridge | solana | Zenith | Pending |
 | alien-id | auction | solana | Zenith | Pending |
 | dinero | staking | solana | Zenith | [link](https://github.com/zenith-security/reports/blob/main/reports/Dinero%20-%20Zenith%20Audit%20Report.pdf) |
